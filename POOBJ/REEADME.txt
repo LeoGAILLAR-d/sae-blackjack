@@ -1,0 +1,52 @@
+SAE BLACKJACK – README
+
+MEMBRES DU PROJET
+Léo – 33 % – Classes cartes, logique du jeu
+Yasser – 33 % – Classes principales, règles
+Kylian – 33 % – Classe IA, tests et README
+
+/////////////////////////////////////////////////////
+
+les résultats des tests de l’IA pour
+les coefficients Blackjack 3 et 2.5 et 1000 euros au départ 
+
+	3:
+
+
+=== Statistiques après 9700 parties ===
+Solde actuel : 1999.0 ?
+Ratio solde : 2.0
+Parties gagnées : 9669
+Taux de victoire : 1.0
+
+=== FIN : Solde doublé après 9701 parties ===
+
+	2.5:
+
+=== Statistiques après 10000 parties ===
+Solde actuel : 338.0 ?
+Ratio solde : 0.34
+Parties gagnées : 40
+Taux de victoire : 0.0
+
+=== FIN : Limite de 10000 parties atteinte ===
+
+
+	Plus petit coefficient pour gagner :
+Après une série de tests par paliers, nous avons déterminé le point de bascule de l'IA :
+
+Coefficient minimal gagnant : Environ 2.8.
+
+Observation :
+
+À 2.7, le solde diminue lentement ou stagne .
+
+À 2.8, l'espérance de gain devient positive et le solde finit par dépasser le capital initial après plusieurs milliers de parties.
+
+/////////////////////////////////////////////////
+
+Pour remplir la matrice dealerScoreProba, nous effectuons 100 000 simulations 
+pour chaque carte initiale possible du croupier. Ce volume de simulations est 
+nécessaire pour garantir que les probabilités de succès ou d'échec du croupier 
+convergent vers des valeurs stables, permettant à l'IA de calculer une espérance 
+de gain précise avant de décider de tirer une carte ou de doubler sa mise.
